@@ -106,7 +106,7 @@ document.addEventListener('DOMContentLoaded', () => {
   // Fires when the block's top reaches about the middle of the screen
   // (the bottom 40% of the screen doesn't count), so it animates where
   // the visitor is looking rather than down at the bottom edge.
-  }, { threshold: 0, rootMargin: '0px 0px -40% 0px' });
+  }, { threshold: 0, rootMargin: '0px 0px -6% 0px' });
   document.querySelectorAll('.reveal').forEach(el => {
     el.classList.add('js-armed');
     observer.observe(el);

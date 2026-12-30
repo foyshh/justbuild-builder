@@ -236,7 +236,7 @@ footer { background: var(--b-panel); border-top: 0; }
 .press-card-frame span { color: var(--b-soft); opacity: 1; }
 
 /* ================= Layouts after mileham.com.au. The home hero and the header keep their own look. ================= */
-:root { --b-page:#FAFAF4; --b-ink:#3C3637; --b-soft:#5F5859; --b-line:#C9C7C1; --m-sage:#AFC4C0; --m-dark:#5B5053; --m-taupe:#CFCCBF; --m-head:'Newsreader','Cormorant Garamond',serif; --m-text:'Manrope','Inter',sans-serif; --m-arrow:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 15 9' fill='none' stroke='%23000' stroke-width='1'%3E%3Cpath d='M0 4.5h14M10 .7l4 3.8-4 3.8'/%3E%3C/svg%3E"); }
+:root { --b-page:#FAFAF4; --b-ink:#3C3637; --b-soft:#5F5859; --b-line:#C9C7C1; --m-sage:#AFC4C0; --m-dark:#2C1E17; --m-taupe:#CFCCBF; --m-head:'Newsreader','Cormorant Garamond',serif; --m-text:'Manrope','Inter',sans-serif; --m-arrow:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 15 9' fill='none' stroke='%23000' stroke-width='1'%3E%3Cpath d='M0 4.5h14M10 .7l4 3.8-4 3.8'/%3E%3C/svg%3E"); }
 body { background-image: none; }
 .tone-white, .tone-sage { background: none; }
 main :is(.body-copy, .page-hero-lede, .curated-name em, .breadcrumbs, .label, .field label, .field input, .field select, .field textarea, .plain, address, summary, .site-date, figcaption, .press-card-name, .press-link, .m-card p, .m-cols p, dt, dd) { font-family: var(--m-text) !important; font-weight: 400; }
@@ -260,7 +260,7 @@ p .arr { width: 46px; height: 19px; vertical-align: -0.2em; margin-right: 8px; }
 main .pill, main .text-link, .m-foot .pill { font-family: var(--m-head); font-weight: 400; font-size: 17px; letter-spacing: -0.02em; padding: 7px 19px 8px; }
 .pill--light, .m-foot .pill { color: #fff; border-color: #fff; }
 .pill--light:hover, .m-foot .pill:hover { background: #fff; color: var(--b-ink); border-color: #fff; }
-.btn.btn-fill { background: var(--m-dark); font-family: var(--m-head); font-weight: 400; font-size: 18px; letter-spacing: -0.02em; } .btn.btn-fill:hover { background: #463C3F; }
+.btn.btn-fill { background: var(--m-dark); font-family: var(--m-head); font-weight: 400; font-size: 18px; letter-spacing: -0.02em; } .btn.btn-fill:hover { background: #4A352A; }
 
 /* Two photos of different heights with words under the shorter one */
 .m-intro { padding-top: 72px; }
@@ -320,7 +320,7 @@ body:not(.portal-page) main .m-close-text h2.headline { font-size: clamp(29px, 2
 .m-foot a { color: #fff; text-decoration: none; } .m-foot a:not(.pill):hover { text-decoration: underline; text-underline-offset: 4px; }
 .m-foot-links a { display: block; margin-bottom: 12px; }
 .m-foot-contact { grid-column: 2; } .m-foot :is(.m-foot-contact, .m-foot-connect) :is(a, address) { display: block; font: 400 14px/1.6 var(--m-text); color: #fff; }
-.m-dot { display: block; font-family: var(--m-head); font-size: 17px; letter-spacing: -0.02em; margin-bottom: 8px; } .m-dot::before { content: ''; display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: var(--m-sage); margin-right: 8px; vertical-align: 2px; }
+.m-foot-h { display: block; font-family: var(--m-head); font-size: 17px; letter-spacing: -0.02em; margin-bottom: 8px; }
 .m-foot-legal { grid-column: 2 / -1; display: flex; flex-wrap: wrap; gap: 8px 24px; align-items: center; font-size: 13px; } .m-foot-legal .foot-credit, .m-foot-legal .foot-credit span { color: #fff; font: 400 13px var(--m-text); opacity: 1; }
 
 /* Page tops */
@@ -407,3 +407,35 @@ body:not(.portal-page) main .m-more h2.m-h { margin-bottom: 40px; } body:not(.po
 .m-foot .foot-credit-logo img { filter: brightness(0) invert(1); }
 body:not(.portal-page) main h2.site-pair-title.m-h { margin-bottom: 32px; } body:not(.portal-page) main h2.faq-title { margin-bottom: 36px; }
 .m-hero--1 .shot img { object-position: 50% 78%; }
+
+/* Row of projects that runs left as the page scrolls. Without the script it is a plain sideways scroller. */
+.m-run { position: relative; padding: 0; --gut: 28px; --ph: clamp(210px, calc(100svh - 446px), 560px); }
+.m-run-stage { padding: 88px 0 32px; } .m-run.is-live .m-run-stage { position: sticky; top: 0; min-height: 100svh; box-sizing: border-box; display: flex; flex-direction: column; justify-content: center; }
+.m-run .m-rule { padding-top: 32px; } .m-run .m-two .body-copy { margin-bottom: 18px; } .m-run .m-h3 { margin-bottom: 10px; }
+.m-run-view { margin-top: 32px; overflow-x: auto; } .m-run.is-live .m-run-view { overflow: hidden; }
+.m-run-track { display: flex; gap: 8px; width: max-content; padding: 0 max(var(--gut), calc((100vw - 1440px) / 2 + var(--gut))); will-change: transform; }
+.m-run-item { flex: none; width: calc(var(--ph) * .95); text-decoration: none; color: var(--b-ink); } .m-run-item img { width: 100%; height: var(--ph); object-fit: cover; display: block; } .m-run-item .curated-name { display: block; position: static; opacity: 1; transform: none; }
+.m-run-bar { height: 1px; background: var(--b-line); margin-top: 22px; } .m-run-bar i { display: block; height: 3px; margin-top: -1px; background: var(--m-dark); transform: scaleX(0); transform-origin: left; } .m-run:not(.is-live) .m-run-bar { display: none; }
+.m-visit { display: grid; grid-template-columns: 1fr 1fr; gap: 8px 24px; margin-top: 80px; } .m-visit .m-43 { aspect-ratio: 607/560; } .m-visit-l { display: flex; flex-direction: column; } .m-visit-l .body-copy { margin: 0 0 36px; max-width: 50ch; } .m-visit-l > .ph { flex: 1; position: relative; min-height: 240px; } .m-visit-l > .ph img { position: absolute; inset: 0; }
+.m-band-foot { display: flex; justify-content: flex-end; margin-top: 28px; }
+.m-top { position: fixed; right: 24px; bottom: 24px; z-index: 40; width: 48px; height: 48px; border-radius: 50%; border: 1px solid rgba(255,255,255,.55); background: var(--m-dark); cursor: pointer; opacity: 0; visibility: hidden; transform: translateY(10px); transition: opacity .3s ease, transform .3s ease, visibility .3s; } .m-top.is-on { opacity: 1; visibility: visible; transform: none; } .m-top:hover { background: #4A352A; } .m-top:focus-visible { outline: 2px solid var(--b-ink); outline-offset: 3px; }
+.m-top::after { content: ''; position: absolute; inset: 0; margin: auto; width: 19px; height: 11px; background: #fff; -webkit-mask: var(--m-arrow) center/contain no-repeat; mask: var(--m-arrow) center/contain no-repeat; transform: rotate(-90deg); }
+.page-photo--full { max-width: none !important; width: 100%; padding: 0 !important; } .page-photo--full img { width: 100%; aspect-ratio: auto; height: min(86vh, 60vw); max-height: none; object-fit: cover; object-position: 50% 30%; }
+/* Hologram */
+.m-half { gap: 72px; align-items: center; } .m-half .m-half-r { grid-column: 2; }
+.holo { position: relative; height: min(700px, 82vh); min-height: 540px; overflow: hidden; background: radial-gradient(ellipse 75% 60% at 50% 58%, #12303F 0%, #0A1820 48%, #06090C 100%); color: #BFEFFF; font: 400 13px/1 var(--m-text); user-select: none; -webkit-user-select: none; }
+.holo canvas, .holo svg { position: absolute; inset: 0; width: 100%; height: 100%; display: block; } .holo canvas { cursor: grab; touch-action: pan-y; } .holo canvas:active { cursor: grabbing; } .holo svg { pointer-events: none; }
+.holo polyline { fill: none; stroke: #7FDFFF; stroke-width: 1; } .holo polyline, .holo-tag { opacity: 0; transition: opacity .5s ease; } .holo.is-open polyline { opacity: .65; } .holo.is-open .holo-tag { opacity: 1; }
+.holo-tag { position: absolute; left: 0; top: 0; pointer-events: none; padding: 5px 8px; margin-left: 6px; border-radius: 3px; background: rgba(6,14,19,.72); color: #E2F8FF; white-space: nowrap; text-shadow: 0 0 12px rgba(90,210,255,.8); }
+.holo-hint { position: absolute; left: 24px; bottom: 32px; pointer-events: none; color: #9CCFDF; }
+.holo-btn { position: absolute; right: 20px; bottom: 20px; background: rgba(8,24,32,.6); color: #E2F8FF; border: 1px solid #6CCBE8; border-radius: 99px; font: 400 14px/1 var(--m-text); padding: 12px 18px; cursor: pointer; } .holo-btn:hover { background: #BFEFFF; color: #06202B; } .holo-btn:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
+.holo--off { background: url(../images/builds/braemar/01.jpg) center/cover; } .holo--off > * { display: none !important; }
+@media (max-width: 860px) {
+  .m-run { --ph: clamp(200px, calc(100svh - 510px), 420px); } .m-run-stage { padding: 72px 0 20px; } .m-run .m-two { gap: 14px; } .m-run .m-rule { padding-top: 24px; } .m-run-view { margin-top: 24px; }
+  .m-visit { grid-template-columns: 1fr; margin-top: 44px; } .m-visit-l .body-copy { margin-bottom: 26px; } .m-visit-l > .ph { min-height: 0; aspect-ratio: 3/2; flex: none; }
+  .m-top { right: 16px; bottom: 16px; width: 44px; height: 44px; }
+  .m-half { gap: 44px; } .m-half .m-half-r { grid-column: 1; order: -1; } .holo { height: 128vw; min-height: 0; max-height: 640px; } .page-photo--full img { height: 118vw; }
+}
+@media (max-width: 860px) and (max-height: 720px) { .m-run { --ph: clamp(190px, calc(100svh - 420px), 420px); } .m-run .m-two .body-copy { display: none; } }
+.m-run-stage > .wrap { width: 100%; box-sizing: border-box; } .m-run .m-two .body-copy { max-width: 50ch; text-wrap: pretty; }
+@media (min-width: 1024px) { .m-run { --gut: 72px; } }
