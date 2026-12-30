@@ -30,6 +30,7 @@
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Cormorant+SC:wght@400;500&family=Inter:wght@300;400;500&family=Mrs+Saint+Delafield&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,300;6..72,400&family=Manrope:wght@400;500&display=swap" rel="stylesheet"/>
 <link href="css/style.css" rel="stylesheet"/>
 <link href="css/builder.css" rel="stylesheet"/>
 <script src="js/analytics.js" defer></script>
@@ -103,288 +104,147 @@
        studio statement, Curated Collections, the process and the closing
        line all scroll up over it, darkening as you go. -->
   <div class="home-scope">
-    <!-- The studio, in one line. -->
-  <section class="statement" aria-label="About Just Build">
-    <div class="wrap statement-grid"><div class="statement-inner reveal">
-      <p class="statement-kicker">Just Build, Singapore</p>
-      <h2 class="statement-title"><span class="statement-caps">We make simple things</span><em>look good.</em></h2>
-      <div class="statement-sign">
-        <span class="signature" aria-hidden="true">Steve Goh</span>
-        <span class="statement-sign-role">Steve Goh, Founder</span>
-      </div>
-      <a href="about.html" class="statement-link">About us</a>
-    </div>
-    <div class="statement-photo img-block"><img loading="lazy" src="images/builds/dining-tulips.jpg" alt="Timber dining table with white tulips in front of a white tiled wall"/></div>
-    </div>
-  </section>
-
-  <!-- Curated Collections -->
-  <section id="collections" class="section-tight tone-sage hero-collections">
+  <section class="m-sec m-intro" aria-label="About Just Build">
     <div class="wrap">
-      <div class="reveal" style="margin-bottom:40px;">
-        <span class="eyebrow" style="display:block; margin-bottom:14px;">Selected Builds</span>
-        <h2 class="headline quiet-title" style="margin:0;">Homes we've built and renovated</h2>
-      </div>
-    </div>
-    <!-- Six curated projects, editorial and image-first: no motion until
-         the visitor hovers, and no more copy on the image than the
-         project name, revealed quietly on hover/focus. The track never
-         auto-plays; the arrows are the only way it moves, one project
-         per click, looping endlessly in either direction (see
-         js/site.js). The set is tripled in the DOM so there's always a
-         run of real items to scroll into on either side; once a click
-         carries the visible window into a duplicate copy, the track
-         snaps back into the middle copy the instant its transition
-         ends, invisibly since the copies are identical. Copies 2 and 3
-         are aria-hidden so a screen reader only ever hears each project
-         once. Each opens the standardized split-gallery project page. -->
-    <div class="wrap reveal">
-      <div class="curated-carousel-wrap">
-        <button type="button" class="curated-arrow curated-arrow-prev" aria-label="Previous project">
-          <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M15 6L9 12L15 18" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        </button>
-        <div class="curated-carousel">
-          <div class="curated-track">
-            <a href="projects/terracotta-kitchen.html" class="curated-item img-block">
-              <img loading="lazy" src="images/builds/terracotta-kitchen/01.jpg" alt="The Terracotta Floor Kitchen"/>
-              <span class="curated-name">The Terracotta Floor Kitchen<em>Kitchen and dining</em></span>
-            </a>
-            <a href="projects/braemar.html" class="curated-item img-block">
-              <img loading="lazy" src="images/builds/braemar/01.jpg" alt="83 Braemar House"/>
-              <span class="curated-name">83 Braemar House<em>Serangoon</em></span>
-            </a>
-            <a href="projects/joo-chiat.html" class="curated-item img-block">
-              <img loading="lazy" src="images/builds/joo-chiat/01.jpg" alt="The Joo Chiat Walk-Up"/>
-              <span class="curated-name">The Joo Chiat Walk-Up<em>Joo Chiat</em></span>
-            </a>
-            <a href="projects/courtyard.html" class="curated-item img-block">
-              <img loading="lazy" src="images/builds/courtyard/01.jpg" alt="The Courtyard House"/>
-              <span class="curated-name">The Courtyard House<em>Landed home renovation</em></span>
-            </a>
-            <a href="projects/blue-kitchen.html" class="curated-item img-block">
-              <img loading="lazy" src="images/builds/blue-kitchen/01.jpg" alt="The Blue Kitchen"/>
-              <span class="curated-name">The Blue Kitchen<em>Open kitchen</em></span>
-            </a>
-            <a href="projects/penthouse.html" class="curated-item img-block">
-              <img loading="lazy" src="images/builds/penthouse/01.jpg" alt="The Spiral Penthouse"/>
-              <span class="curated-name">The Spiral Penthouse<em>Penthouse</em></span>
-            </a>
-            <a href="projects/corner-apartment.html" class="curated-item img-block">
-              <img loading="lazy" src="images/builds/corner-apartment/01.jpg" alt="The Corner Apartment"/>
-              <span class="curated-name">The Corner Apartment<em>Apartment</em></span>
-            </a>
-            <a href="projects/siglap.html" class="curated-item img-block">
-              <img loading="lazy" src="images/builds/siglap/01.jpg" alt="The Concrete Wall House"/>
-              <span class="curated-name">The Concrete Wall House<em>Siglap</em></span>
-            </a>
-            <a href="projects/stone-island.html" class="curated-item img-block">
-              <img loading="lazy" src="images/builds/stone-island/01.jpg" alt="The Stone Island Apartment"/>
-              <span class="curated-name">The Stone Island Apartment<em>Condominium</em></span>
-            </a>
-            <a href="projects/jalan-limau-manis.html" class="curated-item img-block">
-              <img loading="lazy" src="images/builds/jalan-limau-manis/01.jpg" alt="Jalan Limau Manis"/>
-              <span class="curated-name">Jalan Limau Manis<em>Semi-detached house</em></span>
-            </a>
-            <a href="projects/carpenter-street.html" class="curated-item img-block">
-              <img loading="lazy" src="images/builds/carpenter-street/01.jpg" alt="Carpenter Street"/>
-              <span class="curated-name">Carpenter Street<em>Carpenter Street</em></span>
-            </a>
-            <a href="projects/sit-flats.html" class="curated-item img-block">
-              <img loading="lazy" src="images/builds/sit-flats/01.jpg" alt="HDB SIT Flats"/>
-              <span class="curated-name">HDB SIT Flats<em>Apartments</em></span>
-            </a>
-            <a href="projects/lattice.html" class="curated-item img-block">
-              <img loading="lazy" src="images/projects/lattice/01.jpg" alt="The Lattice House, Emerald Hill"/>
-              <span class="curated-name">The Lattice House<em>Emerald Hill</em></span>
-            </a>
-            <a href="projects/terracotta-kitchen.html" class="curated-item img-block" aria-hidden="true" tabindex="-1">
-              <img loading="lazy" src="images/builds/terracotta-kitchen/01.jpg" alt=""/>
-              <span class="curated-name">The Terracotta Floor Kitchen<em>Kitchen and dining</em></span>
-            </a>
-            <a href="projects/braemar.html" class="curated-item img-block" aria-hidden="true" tabindex="-1">
-              <img loading="lazy" src="images/builds/braemar/01.jpg" alt=""/>
-              <span class="curated-name">83 Braemar House<em>Serangoon</em></span>
-            </a>
-            <a href="projects/joo-chiat.html" class="curated-item img-block" aria-hidden="true" tabindex="-1">
-              <img loading="lazy" src="images/builds/joo-chiat/01.jpg" alt=""/>
-              <span class="curated-name">The Joo Chiat Walk-Up<em>Joo Chiat</em></span>
-            </a>
-            <a href="projects/courtyard.html" class="curated-item img-block" aria-hidden="true" tabindex="-1">
-              <img loading="lazy" src="images/builds/courtyard/01.jpg" alt=""/>
-              <span class="curated-name">The Courtyard House<em>Landed home renovation</em></span>
-            </a>
-            <a href="projects/blue-kitchen.html" class="curated-item img-block" aria-hidden="true" tabindex="-1">
-              <img loading="lazy" src="images/builds/blue-kitchen/01.jpg" alt=""/>
-              <span class="curated-name">The Blue Kitchen<em>Open kitchen</em></span>
-            </a>
-            <a href="projects/penthouse.html" class="curated-item img-block" aria-hidden="true" tabindex="-1">
-              <img loading="lazy" src="images/builds/penthouse/01.jpg" alt=""/>
-              <span class="curated-name">The Spiral Penthouse<em>Penthouse</em></span>
-            </a>
-            <a href="projects/corner-apartment.html" class="curated-item img-block" aria-hidden="true" tabindex="-1">
-              <img loading="lazy" src="images/builds/corner-apartment/01.jpg" alt=""/>
-              <span class="curated-name">The Corner Apartment<em>Apartment</em></span>
-            </a>
-            <a href="projects/siglap.html" class="curated-item img-block" aria-hidden="true" tabindex="-1">
-              <img loading="lazy" src="images/builds/siglap/01.jpg" alt=""/>
-              <span class="curated-name">The Concrete Wall House<em>Siglap</em></span>
-            </a>
-            <a href="projects/stone-island.html" class="curated-item img-block" aria-hidden="true" tabindex="-1">
-              <img loading="lazy" src="images/builds/stone-island/01.jpg" alt=""/>
-              <span class="curated-name">The Stone Island Apartment<em>Condominium</em></span>
-            </a>
-            <a href="projects/jalan-limau-manis.html" class="curated-item img-block" aria-hidden="true" tabindex="-1">
-              <img loading="lazy" src="images/builds/jalan-limau-manis/01.jpg" alt=""/>
-              <span class="curated-name">Jalan Limau Manis<em>Semi-detached house</em></span>
-            </a>
-            <a href="projects/carpenter-street.html" class="curated-item img-block" aria-hidden="true" tabindex="-1">
-              <img loading="lazy" src="images/builds/carpenter-street/01.jpg" alt=""/>
-              <span class="curated-name">Carpenter Street<em>Carpenter Street</em></span>
-            </a>
-            <a href="projects/sit-flats.html" class="curated-item img-block" aria-hidden="true" tabindex="-1">
-              <img loading="lazy" src="images/builds/sit-flats/01.jpg" alt=""/>
-              <span class="curated-name">HDB SIT Flats<em>Apartments</em></span>
-            </a>
-            <a href="projects/lattice.html" class="curated-item img-block" aria-hidden="true" tabindex="-1">
-              <img loading="lazy" src="images/projects/lattice/01.jpg" alt=""/>
-              <span class="curated-name">The Lattice House<em>Emerald Hill</em></span>
-            </a>
-            <a href="projects/terracotta-kitchen.html" class="curated-item img-block" aria-hidden="true" tabindex="-1">
-              <img loading="lazy" src="images/builds/terracotta-kitchen/01.jpg" alt=""/>
-              <span class="curated-name">The Terracotta Floor Kitchen<em>Kitchen and dining</em></span>
-            </a>
-            <a href="projects/braemar.html" class="curated-item img-block" aria-hidden="true" tabindex="-1">
-              <img loading="lazy" src="images/builds/braemar/01.jpg" alt=""/>
-              <span class="curated-name">83 Braemar House<em>Serangoon</em></span>
-            </a>
-            <a href="projects/joo-chiat.html" class="curated-item img-block" aria-hidden="true" tabindex="-1">
-              <img loading="lazy" src="images/builds/joo-chiat/01.jpg" alt=""/>
-              <span class="curated-name">The Joo Chiat Walk-Up<em>Joo Chiat</em></span>
-            </a>
-            <a href="projects/courtyard.html" class="curated-item img-block" aria-hidden="true" tabindex="-1">
-              <img loading="lazy" src="images/builds/courtyard/01.jpg" alt=""/>
-              <span class="curated-name">The Courtyard House<em>Landed home renovation</em></span>
-            </a>
-            <a href="projects/blue-kitchen.html" class="curated-item img-block" aria-hidden="true" tabindex="-1">
-              <img loading="lazy" src="images/builds/blue-kitchen/01.jpg" alt=""/>
-              <span class="curated-name">The Blue Kitchen<em>Open kitchen</em></span>
-            </a>
-            <a href="projects/penthouse.html" class="curated-item img-block" aria-hidden="true" tabindex="-1">
-              <img loading="lazy" src="images/builds/penthouse/01.jpg" alt=""/>
-              <span class="curated-name">The Spiral Penthouse<em>Penthouse</em></span>
-            </a>
-            <a href="projects/corner-apartment.html" class="curated-item img-block" aria-hidden="true" tabindex="-1">
-              <img loading="lazy" src="images/builds/corner-apartment/01.jpg" alt=""/>
-              <span class="curated-name">The Corner Apartment<em>Apartment</em></span>
-            </a>
-            <a href="projects/siglap.html" class="curated-item img-block" aria-hidden="true" tabindex="-1">
-              <img loading="lazy" src="images/builds/siglap/01.jpg" alt=""/>
-              <span class="curated-name">The Concrete Wall House<em>Siglap</em></span>
-            </a>
-            <a href="projects/stone-island.html" class="curated-item img-block" aria-hidden="true" tabindex="-1">
-              <img loading="lazy" src="images/builds/stone-island/01.jpg" alt=""/>
-              <span class="curated-name">The Stone Island Apartment<em>Condominium</em></span>
-            </a>
-            <a href="projects/jalan-limau-manis.html" class="curated-item img-block" aria-hidden="true" tabindex="-1">
-              <img loading="lazy" src="images/builds/jalan-limau-manis/01.jpg" alt=""/>
-              <span class="curated-name">Jalan Limau Manis<em>Semi-detached house</em></span>
-            </a>
-            <a href="projects/carpenter-street.html" class="curated-item img-block" aria-hidden="true" tabindex="-1">
-              <img loading="lazy" src="images/builds/carpenter-street/01.jpg" alt=""/>
-              <span class="curated-name">Carpenter Street<em>Carpenter Street</em></span>
-            </a>
-            <a href="projects/sit-flats.html" class="curated-item img-block" aria-hidden="true" tabindex="-1">
-              <img loading="lazy" src="images/builds/sit-flats/01.jpg" alt=""/>
-              <span class="curated-name">HDB SIT Flats<em>Apartments</em></span>
-            </a>
-            <a href="projects/lattice.html" class="curated-item img-block" aria-hidden="true" tabindex="-1">
-              <img loading="lazy" src="images/projects/lattice/01.jpg" alt=""/>
-              <span class="curated-name">The Lattice House<em>Emerald Hill</em></span>
-            </a>
+      <h2 class="headline m-h reveal"><span class="arr" aria-hidden="true"></span>We make simple things look good</h2>
+      <div class="m-pair">
+        <div class="ph m-tall"><img loading="lazy" src="images/builds/dining-tulips.jpg" alt="Timber dining table with white tulips in front of a white tiled wall"/></div>
+        <div>
+          <div class="ph m-wide"><img loading="lazy" src="images/builds/braemar/01.jpg" alt="White three-storey house with a curved roof and a green gate" style="object-position:50% 42%"/></div>
+          <div class="m-under reveal">
+            <h3 class="m-h3">Led by Steve Goh</h3>
+            <p class="body-copy">Just Build is a builder in Singapore. We build and renovate landed homes, apartments and commercial spaces, and we look after the structure, the carpentry and every trade in between.</p>
+            <span class="signature" aria-hidden="true">Steve Goh</span>
+            <a href="about.html" class="pill">About us</a>
           </div>
         </div>
-        <button type="button" class="curated-arrow curated-arrow-next" aria-label="Next project">
-          <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M9 6L15 12L9 18" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        </button>
-      </div>
-      <div class="curated-more">
-        <a href="portfolio.html" class="text-link">View Full Portfolio</a>
       </div>
     </div>
   </section>
 
-  <!-- How a project runs: four real, sequential steps (so numbered),
-       stepping down the page like a staircase on a dark espresso band.
-       The same four steps as the About page. -->
-  <section class="split" aria-label="On site">
-    <div class="split-text reveal"><h2 class="headline" style="margin:0;">Before the paint and the furniture</h2><p class="body-copy">Steel, rebar and concrete, photographed while the houses were still going up.</p><a href="on-site.html" class="pill">See our site photos</a></div>
-    <div class="split-photo"><img loading="lazy" src="images/builds/on-site/011.jpg" alt="Black steel staircase going into a landed home"/></div>
+  <section id="collections" class="m-sec m-builds">
+    <div class="wrap"><div class="m-rule m-two reveal">
+      <h2 class="headline m-h"><span class="arr" aria-hidden="true"></span>Homes we've built and renovated</h2>
+      <div><h3 class="m-h3">And the cafes, shops and offices in between</h3><p class="body-copy">Some of these are new houses. Some are one kitchen, or a cafe on a street corner. Open any photo to see the rest of it.</p><a href="portfolio.html" class="pill">View full portfolio</a></div>
+    </div></div>
+    <div class="curated-carousel-wrap m-strip">
+      <button type="button" class="curated-arrow curated-arrow-prev" aria-label="Previous project"><svg viewBox="0 0 24 24" fill="none"><path d="M15 6L9 12L15 18" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      <div class="curated-carousel"><div class="curated-track">
+            <a href="projects/red-tile-cafe.html" class="curated-item img-block" aria-hidden="true" tabindex="-1"><img loading="lazy" src="images/builds/red-tile-cafe/01.jpg" alt=""/><span class="curated-name">The Red Tile Cafe<em>Cafe</em></span></a>
+            <a href="projects/courtyard.html" class="curated-item img-block" aria-hidden="true" tabindex="-1"><img loading="lazy" src="images/builds/courtyard/01.jpg" alt=""/><span class="curated-name">The Courtyard House<em>Landed home renovation</em></span></a>
+            <a href="projects/carpenter-street.html" class="curated-item img-block" aria-hidden="true" tabindex="-1"><img loading="lazy" src="images/builds/carpenter-street/01.jpg" alt=""/><span class="curated-name">Carpenter Street<em>Co-living space</em></span></a>
+            <a href="projects/terracotta-kitchen.html" class="curated-item img-block" aria-hidden="true" tabindex="-1"><img loading="lazy" src="images/builds/terracotta-kitchen/01.jpg" alt=""/><span class="curated-name">The Terracotta Floor Kitchen<em>Kitchen and dining</em></span></a>
+            <a href="projects/braemar.html" class="curated-item img-block" aria-hidden="true" tabindex="-1"><img loading="lazy" src="images/builds/braemar/01.jpg" alt=""/><span class="curated-name">83 Braemar House<em>Serangoon</em></span></a>
+            <a href="projects/simon-road-cafe.html" class="curated-item img-block" aria-hidden="true" tabindex="-1"><img loading="lazy" src="images/builds/simon-road-cafe/01.jpg" alt=""/><span class="curated-name">The Simon Road Cafe<em>Cafe</em></span></a>
+            <a href="projects/joo-chiat.html" class="curated-item img-block" aria-hidden="true" tabindex="-1"><img loading="lazy" src="images/builds/joo-chiat/01.jpg" alt=""/><span class="curated-name">The Joo Chiat Walk-Up<em>Joo Chiat</em></span></a>
+            <a href="projects/orange-rug-office.html" class="curated-item img-block" aria-hidden="true" tabindex="-1"><img loading="lazy" src="images/builds/orange-rug-office/01.jpg" alt=""/><span class="curated-name">The Orange Rug Office<em>Office</em></span></a>
+            <a href="projects/corner-apartment.html" class="curated-item img-block" aria-hidden="true" tabindex="-1"><img loading="lazy" src="images/builds/corner-apartment/01.jpg" alt=""/><span class="curated-name">The Corner Apartment<em>Apartment</em></span></a>
+            <a href="projects/brick-wall-restaurant.html" class="curated-item img-block" aria-hidden="true" tabindex="-1"><img loading="lazy" src="images/builds/brick-wall-restaurant/01.jpg" alt=""/><span class="curated-name">The Brick Wall Restaurant<em>Restaurant</em></span></a>
+            <a href="projects/siglap.html" class="curated-item img-block" aria-hidden="true" tabindex="-1"><img loading="lazy" src="images/builds/siglap/01.jpg" alt=""/><span class="curated-name">The Concrete Wall House<em>Siglap</em></span></a>
+            <a href="projects/blue-kitchen.html" class="curated-item img-block" aria-hidden="true" tabindex="-1"><img loading="lazy" src="images/builds/blue-kitchen/01.jpg" alt=""/><span class="curated-name">The Blue Kitchen<em>Open kitchen</em></span></a>
+            <a href="projects/holland-village-cafe.html" class="curated-item img-block" aria-hidden="true" tabindex="-1"><img loading="lazy" src="images/builds/holland-village-cafe/01.jpg" alt=""/><span class="curated-name">The Holland Village Cafe<em>Cafe</em></span></a>
+            <a href="projects/stone-island.html" class="curated-item img-block" aria-hidden="true" tabindex="-1"><img loading="lazy" src="images/builds/stone-island/01.jpg" alt=""/><span class="curated-name">The Stone Island Apartment<em>Condominium</em></span></a>
+            <a href="projects/red-tile-cafe.html" class="curated-item img-block"><img loading="lazy" src="images/builds/red-tile-cafe/01.jpg" alt="The Red Tile Cafe"/><span class="curated-name">The Red Tile Cafe<em>Cafe</em></span></a>
+            <a href="projects/courtyard.html" class="curated-item img-block"><img loading="lazy" src="images/builds/courtyard/01.jpg" alt="The Courtyard House"/><span class="curated-name">The Courtyard House<em>Landed home renovation</em></span></a>
+            <a href="projects/carpenter-street.html" class="curated-item img-block"><img loading="lazy" src="images/builds/carpenter-street/01.jpg" alt="Carpenter Street"/><span class="curated-name">Carpenter Street<em>Co-living space</em></span></a>
+            <a href="projects/terracotta-kitchen.html" class="curated-item img-block"><img loading="lazy" src="images/builds/terracotta-kitchen/01.jpg" alt="The Terracotta Floor Kitchen"/><span class="curated-name">The Terracotta Floor Kitchen<em>Kitchen and dining</em></span></a>
+            <a href="projects/braemar.html" class="curated-item img-block"><img loading="lazy" src="images/builds/braemar/01.jpg" alt="83 Braemar House"/><span class="curated-name">83 Braemar House<em>Serangoon</em></span></a>
+            <a href="projects/simon-road-cafe.html" class="curated-item img-block"><img loading="lazy" src="images/builds/simon-road-cafe/01.jpg" alt="The Simon Road Cafe"/><span class="curated-name">The Simon Road Cafe<em>Cafe</em></span></a>
+            <a href="projects/joo-chiat.html" class="curated-item img-block"><img loading="lazy" src="images/builds/joo-chiat/01.jpg" alt="The Joo Chiat Walk-Up"/><span class="curated-name">The Joo Chiat Walk-Up<em>Joo Chiat</em></span></a>
+            <a href="projects/orange-rug-office.html" class="curated-item img-block"><img loading="lazy" src="images/builds/orange-rug-office/01.jpg" alt="The Orange Rug Office"/><span class="curated-name">The Orange Rug Office<em>Office</em></span></a>
+            <a href="projects/corner-apartment.html" class="curated-item img-block"><img loading="lazy" src="images/builds/corner-apartment/01.jpg" alt="The Corner Apartment"/><span class="curated-name">The Corner Apartment<em>Apartment</em></span></a>
+            <a href="projects/brick-wall-restaurant.html" class="curated-item img-block"><img loading="lazy" src="images/builds/brick-wall-restaurant/01.jpg" alt="The Brick Wall Restaurant"/><span class="curated-name">The Brick Wall Restaurant<em>Restaurant</em></span></a>
+            <a href="projects/siglap.html" class="curated-item img-block"><img loading="lazy" src="images/builds/siglap/01.jpg" alt="The Concrete Wall House"/><span class="curated-name">The Concrete Wall House<em>Siglap</em></span></a>
+            <a href="projects/blue-kitchen.html" class="curated-item img-block"><img loading="lazy" src="images/builds/blue-kitchen/01.jpg" alt="The Blue Kitchen"/><span class="curated-name">The Blue Kitchen<em>Open kitchen</em></span></a>
+            <a href="projects/holland-village-cafe.html" class="curated-item img-block"><img loading="lazy" src="images/builds/holland-village-cafe/01.jpg" alt="The Holland Village Cafe"/><span class="curated-name">The Holland Village Cafe<em>Cafe</em></span></a>
+            <a href="projects/stone-island.html" class="curated-item img-block"><img loading="lazy" src="images/builds/stone-island/01.jpg" alt="The Stone Island Apartment"/><span class="curated-name">The Stone Island Apartment<em>Condominium</em></span></a>
+            <a href="projects/red-tile-cafe.html" class="curated-item img-block" aria-hidden="true" tabindex="-1"><img loading="lazy" src="images/builds/red-tile-cafe/01.jpg" alt=""/><span class="curated-name">The Red Tile Cafe<em>Cafe</em></span></a>
+            <a href="projects/courtyard.html" class="curated-item img-block" aria-hidden="true" tabindex="-1"><img loading="lazy" src="images/builds/courtyard/01.jpg" alt=""/><span class="curated-name">The Courtyard House<em>Landed home renovation</em></span></a>
+            <a href="projects/carpenter-street.html" class="curated-item img-block" aria-hidden="true" tabindex="-1"><img loading="lazy" src="images/builds/carpenter-street/01.jpg" alt=""/><span class="curated-name">Carpenter Street<em>Co-living space</em></span></a>
+            <a href="projects/terracotta-kitchen.html" class="curated-item img-block" aria-hidden="true" tabindex="-1"><img loading="lazy" src="images/builds/terracotta-kitchen/01.jpg" alt=""/><span class="curated-name">The Terracotta Floor Kitchen<em>Kitchen and dining</em></span></a>
+            <a href="projects/braemar.html" class="curated-item img-block" aria-hidden="true" tabindex="-1"><img loading="lazy" src="images/builds/braemar/01.jpg" alt=""/><span class="curated-name">83 Braemar House<em>Serangoon</em></span></a>
+            <a href="projects/simon-road-cafe.html" class="curated-item img-block" aria-hidden="true" tabindex="-1"><img loading="lazy" src="images/builds/simon-road-cafe/01.jpg" alt=""/><span class="curated-name">The Simon Road Cafe<em>Cafe</em></span></a>
+            <a href="projects/joo-chiat.html" class="curated-item img-block" aria-hidden="true" tabindex="-1"><img loading="lazy" src="images/builds/joo-chiat/01.jpg" alt=""/><span class="curated-name">The Joo Chiat Walk-Up<em>Joo Chiat</em></span></a>
+            <a href="projects/orange-rug-office.html" class="curated-item img-block" aria-hidden="true" tabindex="-1"><img loading="lazy" src="images/builds/orange-rug-office/01.jpg" alt=""/><span class="curated-name">The Orange Rug Office<em>Office</em></span></a>
+            <a href="projects/corner-apartment.html" class="curated-item img-block" aria-hidden="true" tabindex="-1"><img loading="lazy" src="images/builds/corner-apartment/01.jpg" alt=""/><span class="curated-name">The Corner Apartment<em>Apartment</em></span></a>
+            <a href="projects/brick-wall-restaurant.html" class="curated-item img-block" aria-hidden="true" tabindex="-1"><img loading="lazy" src="images/builds/brick-wall-restaurant/01.jpg" alt=""/><span class="curated-name">The Brick Wall Restaurant<em>Restaurant</em></span></a>
+            <a href="projects/siglap.html" class="curated-item img-block" aria-hidden="true" tabindex="-1"><img loading="lazy" src="images/builds/siglap/01.jpg" alt=""/><span class="curated-name">The Concrete Wall House<em>Siglap</em></span></a>
+            <a href="projects/blue-kitchen.html" class="curated-item img-block" aria-hidden="true" tabindex="-1"><img loading="lazy" src="images/builds/blue-kitchen/01.jpg" alt=""/><span class="curated-name">The Blue Kitchen<em>Open kitchen</em></span></a>
+            <a href="projects/holland-village-cafe.html" class="curated-item img-block" aria-hidden="true" tabindex="-1"><img loading="lazy" src="images/builds/holland-village-cafe/01.jpg" alt=""/><span class="curated-name">The Holland Village Cafe<em>Cafe</em></span></a>
+            <a href="projects/stone-island.html" class="curated-item img-block" aria-hidden="true" tabindex="-1"><img loading="lazy" src="images/builds/stone-island/01.jpg" alt=""/><span class="curated-name">The Stone Island Apartment<em>Condominium</em></span></a>
+      </div></div>
+      <button type="button" class="curated-arrow curated-arrow-next" aria-label="Next project"><svg viewBox="0 0 24 24" fill="none"><path d="M9 6L15 12L9 18" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    </div>
   </section>
 
-  <section class="process-band">
+  <section class="m-band">
     <div class="wrap">
-      <h2 class="headline process-title reveal">One team,<br>start to finish</h2>
-      <ol class="process-steps reveal">
-        <li><span class="process-num">1</span><div><h3>First conversation</h3><p>You tell us about the property, what you want done and the budget.</p></div></li>
-        <li><span class="process-num">2</span><div><h3>Site visit and scope</h3><p>We walk the site, look at the structure, and agree the scope in writing.</p></div></li>
-        <li><span class="process-num">3</span><div><h3>Drawings and materials</h3><p>We build from your architect's drawings, or prepare the layouts with you. Materials are agreed before work starts.</p></div></li>
-        <li><span class="process-num">4</span><div><h3>Build and handover</h3><p>We manage every trade on site and hand over the keys when it is done.</p></div></li>
-      </ol>
+      <p class="m-quote reveal">Some clients come to us with an architect and a full set of drawings. Others come with a house and a rough idea. We build from the first, and help the second get to drawings we can build from.</p>
+      <div class="m-pair m-pair--even">
+        <div class="ph m-43"><img loading="lazy" src="images/builds/carpenter-street/04.jpg" alt="Round tables and green chairs beside terracotta panels"/></div>
+        <div>
+          <div class="ph m-21"><img loading="lazy" src="images/builds/simon-road-cafe/01.jpg" alt="Cafe corner with grey benches, round tables and terracotta tiles"/></div>
+          <div class="m-under reveal">
+            <h3 class="m-h3">It starts with a visit</h3>
+            <p class="body-copy">We walk the site, look at the structure and agree the scope in writing. Materials are settled before work starts.</p>
+            <a href="about.html#process" class="pill">How a project runs</a>
+          </div>
+        </div>
+      </div>
     </div>
   </section>
 
-  <!-- Closing line, set straight over the pinned backdrop photograph
-       (the last thing to rise over it before the footer). -->
-  <section class="closing">
-    <div class="wrap"><div class="closing-grid">
-      <div class="img-block"><img loading="lazy" src="images/builds/green-basin.jpg" alt="Green tiled bathroom with a steel basin in the sun"/></div>
-      <div class="closing-text reveal"><h2 class="headline">Have a house to build?<br>Bring us the drawings.</h2><a href="contact.html" class="pill">Start a Conversation</a></div>
-      <div class="img-block"><img loading="lazy" src="images/builds/pantry.jpg" alt="Pantry with grey-blue cabinets and narrow tiles beside an arched opening"/></div>
+  <section class="m-split" aria-label="On site">
+    <div class="m-split-l">
+      <div class="m-split-text reveal"><h2 class="headline">Before the paint<br>and the furniture</h2><p class="body-copy">Steel, rebar and concrete, photographed while the houses were still going up.</p><a href="on-site.html" class="pill">See our site photos</a></div>
+      <div class="m-split-small"><div class="ph "><img loading="lazy" src="images/builds/on-site/112.jpg" alt="Steel reinforcement laid across a roof slab"/></div><div class="ph "><img loading="lazy" src="images/builds/on-site/186.jpg" alt="Concrete staircase with rolled drawings on a step"/></div></div>
+    </div>
+    <div class="m-split-r"><div class="ph "><img loading="lazy" src="images/builds/on-site/011.jpg" alt="Black steel staircase going into a landed home"/></div>
+      <div class="m-card reveal"><h3 class="m-h3">A staircase on its way in</h3><p>Steel stairs being fitted in a landed home, July 2026.</p></div>
+    </div>
+  </section>
+
+  <section class="m-sec">
+    <div class="wrap"><div class="m-rule m-article">
+      <h2 class="headline m-h reveal"><span class="arr" aria-hidden="true"></span>Opening a cafe, a shop or an office?</h2>
+      <div class="m-article-text reveal"><p class="body-copy">We fit out commercial spaces too. Have a look at the cafes, boutiques, offices and the dental clinic we've finished so far.</p><a href="portfolio.html#commercial" class="pill">See commercial projects</a></div>
+      <div class="ph m-article-ph"><img loading="lazy" src="images/builds/red-tile-cafe/02.jpg" alt="Bench in blue-green tiles below two rounded mirrors"/></div>
     </div></div>
   </section>
 
+  <section class="m-close">
+    <div class="wrap"><div class="m-close-grid">
+      <div class="ph m-close-l"><img loading="lazy" src="images/builds/pantry.jpg" alt="Pantry with grey-blue cabinets beside an arched opening"/></div>
+      <div class="m-close-text reveal"><h2 class="headline">Have a house to build?<br>Bring us the drawings.</h2><div class="pills"><a href="contact.html" class="pill">Start a conversation</a></div></div>
+      <div class="ph m-close-r"><img loading="lazy" src="images/builds/joo-chiat/03.jpg" alt="Timber cabinets behind a hollow brick kitchen counter"/></div>
+    </div></div>
+  </section>
   </div>
   </div>
 
 </main>
 
-<footer>
-  <div class="wrap">
-    <div style="display:grid; grid-template-columns:1fr; gap:48px; padding-bottom:56px;">
-      <div>
-        <span class="foot-mark" style="display:flex; align-items:center; gap:10px; margin-bottom:16px;"><svg class="foot-logo" viewBox="0 0 369 323" aria-hidden="true" focusable="false"><g fill="currentColor"><polygon points="192,236 192,323 369,323 369,265"/><polygon points="177,236 0,265 0,323 177,323"/><polygon points="192,118 192,218 369,255 369,183"/><polygon points="177,118 124,138 124,229 177,218"/><polygon points="192,0 192,100 369,173 369,102"/><polygon points="177,0 0,102 0,173 177,100"/></g></svg>Just Build</span>
-        <p class="body-copy" style="max-width:340px; font-size:14px;">Builder of landed homes, apartments and commercial spaces in Singapore.</p>
-      </div>
-      <div class="foot-links-grid" style="display:grid; grid-template-columns:1fr 1fr 1fr; gap:32px;">
-        <div>
-          <span class="label">Office</span>
-          <address>35B Seah St<br>Singapore 188391</address>
-        </div>
-        <div>
-          <span class="label">Enquiries</span>
-          <a class="plain" href="mailto:steve@justbuild.com.sg">steve@justbuild.com.sg</a>
-        </div>
-        <div>
-          <span class="label">Quick Links</span>
-          <a class="plain" href="index.html" style="display:block;">Home</a>
-          <a class="plain" href="portfolio.html" style="display:block;">Portfolio</a>
-          <a class="plain" href="on-site.html" style="display:block;">On Site</a>
-          <a class="plain" href="about.html" style="display:block;">About</a>
-          <a class="plain" href="contact.html" style="display:block;">Contact</a>
-        </div>
-      </div>
+<footer class="m-foot">
+  <div class="wrap m-foot-grid">
+    <a href="index.html" class="m-foot-mark" aria-label="Just Build, home"><svg class="foot-logo" viewBox="0 0 369 323" aria-hidden="true" focusable="false"><g fill="currentColor"><polygon points="192,236 192,323 369,323 369,265"/><polygon points="177,236 0,265 0,323 177,323"/><polygon points="192,118 192,218 369,255 369,183"/><polygon points="177,118 124,138 124,229 177,218"/><polygon points="192,0 192,100 369,173 369,102"/><polygon points="177,0 0,102 0,173 177,100"/></g></svg></a>
+    <div class="m-foot-main">
+      <p class="m-foot-line">Builder of landed homes, apartments and commercial spaces in Singapore. One team from the first site visit to the day you get the keys.</p>
+      <a href="contact.html" class="pill pill--light">Start a conversation</a>
     </div>
-    <div class="foot-bottom">
-      <span>&copy; 2026 All Rights Reserved.</span>
-      <div style="display:flex; gap:24px; align-items:center; flex-wrap:wrap;">
-        <a href="privacy-policy.html">Privacy Policy</a>
-        <a href="terms-of-service.html">Terms of Service</a>
-        <a class="foot-credit foot-credit-logo" href="https://slate.sg" target="_blank" rel="noopener"><span>Designed by</span><img src="images/slate-logo.png" alt="Slate.sg" width="53" height="18"/></a>
-      </div>
-    </div>
+    <nav class="m-foot-links" aria-label="Footer">
+      <a href="index.html">Home</a>
+      <a href="portfolio.html">Portfolio</a>
+      <a href="on-site.html">On Site</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="m-foot-contact"><span class="m-dot">Contact</span><address>35B Seah St<br>Singapore 188391</address><a href="mailto:steve@justbuild.com.sg">steve@justbuild.com.sg</a></div>
+    <div class="m-foot-connect"><span class="m-dot">Connect</span><a href="https://www.instagram.com/just_build_ltd/" target="_blank" rel="noopener">Instagram</a><a href="https://wa.me/6596950765" target="_blank" rel="noopener">WhatsApp</a></div>
+    <div class="m-foot-legal"><span>&copy; 2026 All Rights Reserved.</span><a href="privacy-policy.html">Privacy Policy</a><a href="terms-of-service.html">Terms of Service</a><a class="foot-credit foot-credit-logo" href="https://slate.sg" target="_blank" rel="noopener"><span>Designed by</span><img src="images/slate-logo.png" alt="Slate.sg" width="53" height="18"/></a></div>
   </div>
 </footer>
 
 <script src="js/site.js"></script>
+<script src="js/photos.js"></script>
 </body>
 </html>
