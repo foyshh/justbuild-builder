@@ -1,0 +1,20 @@
+/* Builder version: small additions on top of style.css */
+.site-figs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 48px 28px; }
+.site-figs figure, .site-pair figure { margin: 0; }
+.site-figs img, .site-pair img { width: 100%; aspect-ratio: 1/1; object-fit: cover; display: block; }
+.site-figs figcaption, .site-pair figcaption { margin-top: 14px; font-size: 14px; line-height: 1.6; }
+.site-date { display: block; font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; opacity: 0.65; margin-bottom: 4px; }
+.site-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px; }
+.site-pair + .site-pair-title, .site-pair-title { margin: 0 0 28px; }
+.site-pair--three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.site-block + .site-block { margin-top: 88px; }
+@media (max-width: 900px) { .site-figs { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px 18px; } }
+.body-copy a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+@media (max-width: 560px) { .site-pair--three { grid-template-columns: 1fr; } .site-figs { gap: 28px 12px; } .site-figs figcaption { font-size: 13px; } .site-pair { gap: 12px; } .site-block + .site-block { margin-top: 56px; } }
+/* Instagram photos are square, so their galleries get a taller stage. */
+.project-stage-img { object-position: 50% 50%; }
+.project-gallery--square .project-stage-img { object-fit: cover; }
+@media (min-width: 960px) {
+  .project-gallery--square { grid-template-columns: minmax(260px, 320px) 1fr; grid-template-rows: 660px; height: 660px; }
+}
+@media (max-width: 959.98px) { .project-gallery--square .project-stage { aspect-ratio: 1/1; } }

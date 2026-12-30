@@ -1,0 +1,3 @@
+# Preview copy. Kept out of search so it never competes with justbuild.com.sg.
+User-agent: *
+Disallow: /
